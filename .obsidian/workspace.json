@@ -1,0 +1,312 @@
+{
+  "main": {
+    "id": "ff50f80c569de565",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1409790e390ea82",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5caa1466b6a7c30",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "282ce38c3cb8a850",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/02 In The Shadows.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02 In The Shadows"
+            }
+          },
+          {
+            "id": "013502180814f49e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/03 Access Denied.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03 Access Denied"
+            }
+          },
+          {
+            "id": "fd10387bff4f347c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/04 Signal in the Noise.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "04 Signal in the Noise"
+            }
+          },
+          {
+            "id": "5591f290aa212c07",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/05 The Listener.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "05 The Listener"
+            }
+          },
+          {
+            "id": "b0bb4f48192ae94b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/06 Ghost in the Machine.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "06 Ghost in the Machine"
+            }
+          },
+          {
+            "id": "419e66a359ac1fb8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/07 Lost in Translation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "07 Lost in Translation"
+            }
+          },
+          {
+            "id": "cc4162c3259836e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/05 The Listener.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "05 The Listener"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2090285e4b6a5056",
+    "type": "split",
+    "children": [
+      {
+        "id": "7053126f37243175",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "656895b7ba3079b0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fcabd3ef59a75dad",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8adce2c77868cc7e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2d373b3f36113601",
+    "type": "split",
+    "children": [
+      {
+        "id": "c74f41ce1afbf562",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1936a891655514c4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "08 Something's Running.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 08 Something's Running"
+            }
+          },
+          {
+            "id": "198d6482f4da9bf0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "08 Something's Running.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 08 Something's Running"
+            }
+          },
+          {
+            "id": "d97e466b10b2e9ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0894f0cc920b3d08",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a7334e81827ae87e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "08 Something's Running.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 08 Something's Running"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "cc4162c3259836e7",
+  "lastOpenFiles": [
+    "BreachLabs/Ghost/08 Something's Running.md",
+    "BreachLabs/Ghost/04 Signal in the Noise.md",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616194457.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616193946.png",
+    "BreachLabs/Ghost/07 Lost in Translation.md",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616193732.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616193104.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616193002.png",
+    "BreachLabs/Ghost/06 Ghost in the Machine.md",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616192922.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616192744.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616192653.png",
+    "BreachLabs/Ghost/05 The Listener.md",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616192557.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260616192522.png",
+    "BreachLabs/Ghost/02 In The Shadows.md",
+    "BreachLabs/Ghost/01 Name Game.md",
+    "BreachLabs/Ghost/03 Access Denied.md",
+    "BreachLabs/Ghost/00 First Contact.md",
+    "BreachLabs/Ghost/Attachments",
+    "Untitled",
+    "BreachLabs/Ghost",
+    "BreachLabs",
+    "Welcome.md"
+  ]
+}
