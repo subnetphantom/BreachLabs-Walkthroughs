@@ -111,16 +111,86 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BreachLabs/Ghost/05 The Listener.md",
+                "file": "BreachLabs/Ghost/09 Noise FLoor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05 The Listener"
+              "title": "09 Noise FLoor"
+            }
+          },
+          {
+            "id": "d1b8ef14aa35ccea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/10 Binary Strings.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10 Binary Strings"
+            }
+          },
+          {
+            "id": "1974bbfc19131b5b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/11 Wrapped Three Deep.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "11 Wrapped Three Deep"
+            }
+          },
+          {
+            "id": "1242f33a0fb9106f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/12 Key Not Password.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12 Key Not Password"
+            }
+          },
+          {
+            "id": "b27bf3c9107e286e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/13 Port 30000.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "13 Port 30000"
+            }
+          },
+          {
+            "id": "845557dcb4e84999",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BreachLabs/Ghost/14 TLS, Not Plaintext.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "14 TLS, Not Plaintext"
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -282,23 +352,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "cc4162c3259836e7",
+  "active": "845557dcb4e84999",
   "lastOpenFiles": [
+    "BreachLabs/Ghost/13 Port 30000.md",
+    "BreachLabs/Ghost/14 TLS, Not Plaintext.md",
+    "BreachLabs/Ghost/12 Key Not Password.md",
+    "BreachLabs/Ghost/11 Wrapped Three Deep.md",
+    "Attachments/Pasted image 20260619211656.png",
+    "Attachments/Pasted image 20260619211628.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260619211429.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260619211412.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260617205913.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260617204904.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260617204833.png",
+    "BreachLabs/Ghost/Attachments/Pasted image 20260617204824.png",
+    "Attachments/Pasted image 20260617203804.png",
+    "Attachments/Pasted image 20260617203641.png",
+    "BreachLabs/Ghost/10 Binary Strings.md",
+    "BreachLabs/Ghost/09 Noise FLoor.md",
     "BreachLabs/Ghost/08 Something's Running.md",
-    "BreachLabs/Ghost/04 Signal in the Noise.md",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616194457.png",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616193946.png",
+    "Attachments",
     "BreachLabs/Ghost/07 Lost in Translation.md",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616193732.png",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616193104.png",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616193002.png",
-    "BreachLabs/Ghost/06 Ghost in the Machine.md",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616192922.png",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616192744.png",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616192653.png",
     "BreachLabs/Ghost/05 The Listener.md",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616192557.png",
-    "BreachLabs/Ghost/Attachments/Pasted image 20260616192522.png",
+    "BreachLabs/Ghost/04 Signal in the Noise.md",
+    "BreachLabs/Ghost/06 Ghost in the Machine.md",
     "BreachLabs/Ghost/02 In The Shadows.md",
     "BreachLabs/Ghost/01 Name Game.md",
     "BreachLabs/Ghost/03 Access Denied.md",
